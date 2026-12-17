@@ -124,9 +124,6 @@ img { max-width: 100%; display: block; }
 /* ---------- Hero ---------- */
 .hero {
   padding: clamp(4rem, 10vw, 7.5rem) 0 clamp(3rem, 7vw, 5rem);
-  background:
-    radial-gradient(60rem 30rem at 85% -10%, var(--accent-soft), transparent 60%),
-    radial-gradient(40rem 22rem at -10% 110%, var(--accent-soft), transparent 55%);
 }
 .eyebrow {
   margin: 0 0 .9rem;
@@ -173,7 +170,6 @@ img { max-width: 100%; display: block; }
 
 /* ---------- Sections ---------- */
 .section { padding-block: clamp(3rem, 7vw, 4.5rem); }
-.section:nth-of-type(even) { background: var(--bg-inset); }
 h2 {
   margin: 0 0 .6rem;
   font-size: clamp(1.6rem, 3.5vw, 2.1rem);

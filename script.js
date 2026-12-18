@@ -45,44 +45,36 @@
 
   /* ----- Typewriter on hero lead paragraph ----- */
   var tw = document.getElementById("typewriter");
-  // The lead text split around the bold portion
   var before = "Engineering student focused on ";
   var bold   = "[embedded systems / power / robotics]";
   var after  = ". I like taking problems from a sketch on paper to a tested, working prototype — and explaining what I learned along the way.";
-  var CHAR_DELAY = 22; // ms per character — faster feels better for a paragraph
+  var CHAR_DELAY = 22;
+
+  // Pre-build the three nodes; type into them in sequence
+  var beforeNode = document.createTextNode("");
+  var strongEl   = document.createElement("strong");
+  var afterNode  = document.createTextNode("");
+  tw.appendChild(beforeNode);
+  tw.appendChild(strongEl);
+  tw.appendChild(afterNode);
 
   var phase = 0; // 0 = before, 1 = bold, 2 = after
   var i = 0;
-  var strongEl = null;
 
   function type() {
     if (phase === 0) {
       if (i < before.length) {
-        tw.insertBefore(document.createTextNode(before.charAt(i)), tw.lastChild || null);
-        i++;
+        beforeNode.data += before.charAt(i++);
         setTimeout(type, CHAR_DELAY);
-      } else {
-        // Create the <strong> node and move into phase 1
-        strongEl = document.createElement("strong");
-        tw.appendChild(strongEl);
-        phase = 1;
-        i = 0;
-        setTimeout(type, CHAR_DELAY);
-      }
+      } else { phase = 1; i = 0; setTimeout(type, CHAR_DELAY); }
     } else if (phase === 1) {
       if (i < bold.length) {
-        strongEl.textContent += bold.charAt(i);
-        i++;
+        strongEl.textContent += bold.charAt(i++);
         setTimeout(type, CHAR_DELAY);
-      } else {
-        phase = 2;
-        i = 0;
-        setTimeout(type, CHAR_DELAY);
-      }
+      } else { phase = 2; i = 0; setTimeout(type, CHAR_DELAY); }
     } else {
       if (i < after.length) {
-        tw.appendChild(document.createTextNode(after.charAt(i)));
-        i++;
+        afterNode.data += after.charAt(i++);
         setTimeout(type, CHAR_DELAY);
       } else {
         setTimeout(function () { tw.classList.add("done"); }, 800);

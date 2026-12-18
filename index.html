@@ -15,7 +15,7 @@
 
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#top">Portfolio</a>
+      <span class="brand" aria-hidden="true"></span>
       <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
         <span aria-hidden="true"></span>
       </button>
@@ -35,7 +35,7 @@
     <section class="hero" id="top">
       <div class="container hero-inner">
         <p class="eyebrow">Electrical Engineering · Class of 2026</p>
-        <h1>Hi, I'm <span class="accent">Your Name</span>.</h1>
+        <h1>Hi, I'm <span class="accent" id="typewriter" aria-label="Your Name"></span>.</h1>
         <p class="lead">
           Engineering student focused on <strong>[embedded systems / power / robotics]</strong>.
           I like taking problems from a sketch on paper to a tested, working prototype —
@@ -51,7 +51,7 @@
     </section>
 
     <!-- ================= ABOUT ================= -->
-    <section id="about" class="section container" aria-labelledby="about-title">
+    <section id="about" class="section container" aria-labelledby="about-title" data-reveal>
       <h2 id="about-title">About</h2>
       <div class="about-text">
         <p>Two or three short paragraphs: what you study, what kind of problems you enjoy, what you're looking for in a first engineering role. Write it like you'd speak in an interview, and keep the tone plain.</p>
@@ -60,7 +60,7 @@
     </section>
 
     <!-- ================= PROJECTS ================= -->
-    <section id="projects" class="section container" aria-labelledby="projects-title">
+    <section id="projects" class="section container" aria-labelledby="projects-title" data-reveal>
       <h2 id="projects-title">Selected projects</h2>
       <p class="section-intro">Three or four strong projects with clear outcomes beat a long list. For each one, state the problem, your specific contribution, and a measurable result.</p>
 
@@ -117,7 +117,7 @@
     </section>
 
     <!-- ================= EXPERIENCE ================= -->
-    <section id="experience" class="section container" aria-labelledby="experience-title">
+    <section id="experience" class="section container" aria-labelledby="experience-title" data-reveal>
       <h2 id="experience-title">Experience &amp; education</h2>
       <ol class="timeline">
         <li class="timeline-entry">
@@ -139,7 +139,7 @@
     </section>
 
     <!-- ================= SKILLS ================= -->
-    <section id="skills" class="section container" aria-labelledby="skills-title">
+    <section id="skills" class="section container" aria-labelledby="skills-title" data-reveal>
       <h2 id="skills-title">Skills</h2>
       <p class="section-intro">Only list skills you can discuss confidently in an interview.</p>
       <div class="skills-grid">
@@ -165,7 +165,7 @@
     </section>
 
     <!-- ================= CONTACT ================= -->
-    <section id="contact" class="section container contact" aria-labelledby="contact-title">
+    <section id="contact" class="section container contact" aria-labelledby="contact-title" data-reveal>
       <h2 id="contact-title">Contact</h2>
       <p>The fastest way to reach me is by email. I'm currently looking for <strong>[full-time roles / internships] starting [term/year]</strong>.</p>
       <p class="contact-actions">

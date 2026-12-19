@@ -124,7 +124,7 @@ img { max-width: 100%; display: block; }
 
 /* ---------- Hero ---------- */
 .hero {
-  padding: clamp(4rem, 10vw, 7.5rem) 0 clamp(3rem, 7vw, 5rem);
+  padding: clamp(2.5rem, 7vw, 5rem) 0 clamp(2rem, 4vw, 3rem);
 }
 .eyebrow {
   margin: 0 0 .9rem;
@@ -195,7 +195,7 @@ img { max-width: 100%; display: block; }
 }
 
 /* ---------- Sections ---------- */
-.section { padding-block: clamp(3rem, 7vw, 4.5rem); }
+.section { padding-block: clamp(1.5rem, 3.5vw, 2.5rem); }
 h2 {
   margin: 0 0 .6rem;
   font-size: clamp(1.6rem, 3.5vw, 2.1rem);

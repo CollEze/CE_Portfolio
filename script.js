@@ -45,9 +45,9 @@
 
   /* ----- Typewriter on hero lead paragraph ----- */
   var tw = document.getElementById("typewriter");
-  var before = "Electrical Engineering student @ ";
-  var bold   = "[University of Waterloo]";
-  var after  = " searching for full time positions";
+  var before = "Electrical Engineering student at The ";
+  var bold   = "University of Waterloo";
+  var after  = " searching for full time positions.";
   var CHAR_DELAY = 22;
 
   // Pre-build the three nodes; type into them in sequence
